@@ -1,16 +1,12 @@
-# Environments
+
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.pyc
 .env
-.env.local
-.env.*.local
-
-# Frontend
-frontend/node_modules/
-frontend/dist/
-
-# Backend
-backend/.venv/
-backend/__pycache__/
-backend/**/__pycache__/
-backend/*.db
-backend/*.sqlite3
-.pytest_cache/
+.env.*
+!.env.example
+.firebase/
+*.log
